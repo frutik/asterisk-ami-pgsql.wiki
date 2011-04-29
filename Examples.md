@@ -20,7 +20,7 @@
      Address-Port |   Status    |     CodecOrder     | SIP-Useragent | MaxCallBR | Busy-level 
     --------------+-------------+--------------------+---------------+-----------+------------
      5060         | OK (234 ms) | ulaw,alaw,g729,gsm | NetDial       | 384 kbps  | 
-   (1 row)
+    (1 row)
 
 ### Add agent to queue
 
