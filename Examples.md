@@ -21,3 +21,11 @@
     --------------+-------------+--------------------+---------------+-----------+------------
      5060         | OK (234 ms) | ulaw,alaw,g729,gsm | NetDial       | 384 kbps  | 
    (1 row)
+
+### Add agent to queue
+
+    select asterisk.queue_add('localhost', 'incomming_queue', 'AGENT/007');
+
+### Remove agent from queue
+
+    select asterisk.queue_remove('localhost', 'incomming_queue', 'AGENT/007');
