@@ -13,3 +13,11 @@
     2254   | OK (12 ms) | peer           | yes        | 215        | no             | yes     | no  | no           | SIP         | 10.1.10.3      | PeerEntry
     2253   | OK (12 ms) | peer           | yes        | 214        | no             | yes     | no  | no           | SIP         | 10.1.10.3      | PeerEntry
     (3 rows)
+
+### Check peer
+
+    asterisk=# select "Address-Port", "Status", "CodecOrder", "SIP-Useragent", "MaxCallBR", "Busy-level" from asterisk.sipshowpeer('127.0.0.1', '1117');
+     Address-Port |   Status    |     CodecOrder     | SIP-Useragent | MaxCallBR | Busy-level 
+    --------------+-------------+--------------------+---------------+-----------+------------
+     5060         | OK (234 ms) | ulaw,alaw,g729,gsm | NetDial       | 384 kbps  | 
+   (1 row)
