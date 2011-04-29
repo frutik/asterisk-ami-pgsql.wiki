@@ -1,0 +1,1 @@
+Welcome to the asterisk-ami-pgsql wiki!
